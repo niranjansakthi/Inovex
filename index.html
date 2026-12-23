@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NexaFlow AI — Custom AI Systems That Book Leads &amp; Eliminate Manual Work</title>
-  <meta name="description" content="Custom AI booking agents, GST invoice processing, and RAG knowledge assistants built in 5–7 days." />
+  <title>Inovex — AI Chatbots &amp; Appointment Booking via WhatsApp &amp; Web</title>
+  <meta name="description" content="Inovex builds AI chatbots and automated appointment booking systems via WhatsApp and Web, plus document processing and custom RAG assistants." />
+  <meta property="og:title" content="Inovex — AI Chatbots &amp; Appointment Booking via WhatsApp &amp; Web" />
+  <meta property="og:description" content="24/7 AI chatbots and appointment booking over WhatsApp &amp; Web. Test our live demo." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -19,10 +22,10 @@
             mono: ['"JetBrains Mono"', 'monospace'],
           },
           colors: {
-            obsidian: '#09090B',
-            surface: '#111114',
-            emeraldAccent: '#10B981',
-            indigoAccent: '#6366F1',
+            deepBlack: '#000000',
+            surface: '#09090D',
+            neonBlue: '#00A3FE',
+            neonRose: '#FC1D95',
           },
         },
       },
@@ -30,24 +33,24 @@
   </script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
-<body class="bg-[#09090B] bg-grid-pattern text-zinc-100 font-sans antialiased overflow-x-hidden selection:bg-emerald-500/30 selection:text-emerald-200">
+<body class="bg-[#000000] bg-grid-pattern text-zinc-100 font-sans antialiased overflow-x-hidden selection:bg-[#00A3FE]/30 selection:text-white">
 
   <!-- Sticky Glass Navbar -->
-  <header class="glass-nav sticky top-0 z-50 border-b border-white/[0.08] bg-[#09090B]/80 backdrop-blur-xl">
+  <header class="glass-nav sticky top-0 z-50 border-b border-white/[0.09] bg-black/85 backdrop-blur-xl">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
       <a href="#" class="flex items-center gap-2.5 min-h-[44px]">
-        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-500 to-indigo-500 text-xs font-bold text-zinc-950 shadow-lg shadow-emerald-500/20">
-          NF
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#00A3FE] to-[#FC1D95] text-xs font-extrabold text-black shadow-lg shadow-[#00A3FE]/25">
+          IX
         </span>
-        <span class="text-base font-bold tracking-tight text-white" data-config="agencyName">NexaFlow AI</span>
+        <span class="text-base font-bold tracking-tight text-white" data-config="agencyName">Inovex</span>
       </a>
 
       <!-- Desktop Nav -->
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-400" aria-label="Main navigation">
-        <a href="#services" class="hover:text-white transition-colors">Services</a>
-        <a href="#live-demo" class="hover:text-white transition-colors">Live Demo</a>
-        <a href="#process" class="hover:text-white transition-colors">Process</a>
-        <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+        <a href="#services" class="hover:text-[#00A3FE] transition-colors">Services</a>
+        <a href="#live-demo" class="hover:text-[#00A3FE] transition-colors">Live Demo</a>
+        <a href="#process" class="hover:text-[#00A3FE] transition-colors">Process</a>
+        <a href="#reviews" class="hover:text-[#FC1D95] transition-colors">Reviews</a>
       </nav>
 
       <div class="hidden md:flex items-center gap-3">
@@ -56,7 +59,7 @@
           data-config-href="calLink"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:bg-emerald-400"
+          class="btn-primary text-sm"
         >
           Book Free Audit
         </a>
@@ -69,7 +72,7 @@
         aria-label="Toggle navigation menu"
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="md:hidden inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-white/10 bg-[#111114] text-zinc-200 hover:border-white/20"
+        class="md:hidden inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-white/15 bg-[#09090D] text-zinc-200 hover:border-[#00A3FE]"
       >
         <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -78,18 +81,18 @@
     </div>
 
     <!-- Mobile Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-white/[0.08] bg-[#09090B]/95 px-4 pb-5 pt-3">
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/[0.09] bg-black/95 px-4 pb-5 pt-3">
       <nav class="flex flex-col gap-1 text-sm font-medium text-zinc-300" aria-label="Mobile navigation">
-        <a href="#services" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-white">Services</a>
-        <a href="#live-demo" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-white">Live Demo</a>
-        <a href="#process" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-white">Process</a>
-        <a href="#pricing" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-white">Pricing</a>
+        <a href="#services" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-[#00A3FE]">Services</a>
+        <a href="#live-demo" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-[#00A3FE]">Live Demo</a>
+        <a href="#process" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-[#00A3FE]">Process</a>
+        <a href="#reviews" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 hover:bg-white/5 hover:text-[#FC1D95]">Reviews</a>
         <a
           href="https://cal.com/ra-bruhh-aios7z/30min"
           data-config-href="calLink"
           target="_blank"
           rel="noopener noreferrer"
-          class="mobile-nav-link mt-2 flex min-h-[44px] items-center justify-center rounded-lg bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-zinc-950 hover:bg-emerald-400"
+          class="mobile-nav-link btn-primary mt-2 w-full text-sm"
         >
           Book Free Audit
         </a>
@@ -102,17 +105,17 @@
     <section class="relative mx-auto max-w-6xl px-4 pt-14 pb-16 sm:px-6 md:pt-20 md:pb-24">
       <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
         <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-mono font-medium tracking-wider text-emerald-300">
+          <div class="inline-flex items-center gap-2 rounded-full border border-[#00A3FE]/40 bg-[#00A3FE]/10 px-3.5 py-1.5 text-xs font-mono font-medium tracking-wider text-[#00A3FE]">
             <span class="status-pulse"></span>
             ● ACCEPTING NEW CLIENTS
           </div>
 
           <h1 class="mt-6 text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
-            Custom AI Systems That <span class="text-gradient-accent">Book Leads</span> &amp; Eliminate Manual Work
+            AI Chatbots &amp; <span class="text-gradient-accent">Appointment Booking</span> via WhatsApp &amp; Web
           </h1>
 
           <p class="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-            We design and deploy production WhatsApp AI booking agents, automated GST invoice pipelines, and custom RAG knowledge assistants — shipped in 5–7 days.
+            Inovex builds 24/7 AI chatbots that qualify leads, check live calendar availability, and book appointments automatically over WhatsApp and Web — shipped in 5–7 days.
           </p>
 
           <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -121,111 +124,110 @@
               data-config-href="liveDemoUrl"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn-primary gap-2 text-sm"
+              class="btn-primary gap-2 text-sm sm:text-base"
             >
               Try Live Demo
-              <span aria-hidden="true">→</span>
+              <span aria-hidden="true">↗</span>
             </a>
             <a
               href="https://cal.com/ra-bruhh-aios7z/30min"
               data-config-href="calLink"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn-secondary text-sm"
+              class="btn-secondary text-sm sm:text-base"
             >
               Book Free Audit
             </a>
           </div>
+
+          <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-zinc-500">
+            <span><span class="text-[#00A3FE]">●</span> &lt; 3s reply speed</span>
+            <span><span class="text-[#FC1D95]">●</span> WhatsApp + Web Chat</span>
+            <span><span class="text-[#00A3FE]">●</span> Live Google Calendar sync</span>
+          </div>
         </div>
 
-        <!-- Interactive Workflow Preview -->
+        <!-- Hero Interactive Workflow Preview -->
         <div class="lg:col-span-5">
-          <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-5 shadow-2xl">
+          <div class="bento-card rounded-2xl border border-white/10 bg-[#09090D] p-4 sm:p-5 shadow-2xl shadow-[#00A3FE]/10">
             <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
-              <span class="font-mono text-xs uppercase tracking-wider text-zinc-400">Live Workflow Preview</span>
-              <span class="inline-flex items-center gap-1.5 font-mono text-[11px] text-emerald-400">
-                <span class="status-pulse"></span>
-                ONLINE
-              </span>
-            </div>
-            <div class="pipeline-pulse h-0.5 w-full rounded-full mt-2"></div>
-
-            <!-- Switcher Tabs -->
-            <div class="mt-3 grid grid-cols-3 gap-1.5 rounded-xl bg-[#09090B] p-1 border border-white/[0.06]" role="tablist" aria-label="Workflow preview switcher">
-              <button
-                type="button"
-                role="tab"
-                aria-selected="true"
-                data-preview-tab="booking"
-                class="preview-tab min-h-[44px] rounded-lg px-2 py-1.5 text-xs font-semibold transition bg-white/10 text-white"
-              >
-                Booking
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected="false"
-                data-preview-tab="invoice"
-                class="preview-tab min-h-[44px] rounded-lg px-2 py-1.5 text-xs font-semibold transition text-zinc-400 hover:text-white"
-              >
-                Invoices
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected="false"
-                data-preview-tab="rag"
-                class="preview-tab min-h-[44px] rounded-lg px-2 py-1.5 text-xs font-semibold transition text-zinc-400 hover:text-white"
-              >
-                RAG Bot
-              </button>
+              <div class="flex items-center gap-1.5" role="tablist" aria-label="Workflow preview switcher">
+                <button
+                  type="button"
+                  data-preview-tab="booking"
+                  aria-selected="true"
+                  class="rounded-md bg-white/10 px-2.5 py-1.5 text-xs font-mono text-white transition min-h-[36px]"
+                >
+                  Booking Bot
+                </button>
+                <button
+                  type="button"
+                  data-preview-tab="invoice"
+                  aria-selected="false"
+                  class="rounded-md px-2.5 py-1.5 text-xs font-mono text-zinc-400 hover:text-white transition min-h-[36px]"
+                >
+                  Invoice OCR
+                </button>
+                <button
+                  type="button"
+                  data-preview-tab="rag"
+                  aria-selected="false"
+                  class="rounded-md px-2.5 py-1.5 text-xs font-mono text-zinc-400 hover:text-white transition min-h-[36px]"
+                >
+                  RAG Chat
+                </button>
+              </div>
+              <span class="font-mono text-[11px] text-[#00A3FE]">LIVE FLOW</span>
             </div>
 
-            <!-- Panel 1: Booking -->
+            <!-- Panel 1: WhatsApp + Web Booking -->
             <div data-preview-panel="booking" class="mt-4 space-y-3">
-              <div class="rounded-xl border border-white/[0.06] bg-[#09090B] p-3.5">
-                <div class="text-[11px] font-mono text-zinc-500">01. INBOUND WHATSAPP</div>
-                <div class="mt-1 text-sm text-zinc-200">"Hi, can I book a dental consult tomorrow afternoon?"</div>
+              <div class="rounded-xl border border-white/[0.08] bg-black p-3.5">
+                <div class="text-[11px] font-mono text-zinc-500">01. INBOUND LEAD (WHATSAPP / WEB)</div>
+                <div class="mt-1 text-sm text-zinc-200">"Any consultation slot open tomorrow morning?"</div>
               </div>
-              <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-indigo-300">02. AI AGENT + CAL.COM</div>
-                <div class="mt-1 text-xs font-mono text-zinc-300">get_available_slots("2026-12-24") → 2:00 PM, 4:30 PM IST</div>
+              <div class="h-0.5 w-full rounded-full pipeline-pulse"></div>
+              <div class="pipeline-node-active rounded-xl border border-[#00A3FE]/40 bg-[#00A3FE]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#00A3FE]">02. CAL.COM LIVE CHECK (IST)</div>
+                <div class="mt-1 text-xs font-mono text-zinc-200">Found: 10:00 AM IST • 11:30 AM IST • 2:00 PM IST</div>
               </div>
-              <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-emerald-300">03. CONFIRMED ✅</div>
-                <div class="mt-1 text-sm text-zinc-100">Booked for 2:00 PM IST. Calendar invite &amp; reminder sent.</div>
-              </div>
-            </div>
-
-            <!-- Panel 2: Invoice -->
-            <div data-preview-panel="invoice" class="hidden mt-4 space-y-3">
-              <div class="rounded-xl border border-white/[0.06] bg-[#09090B] p-3.5">
-                <div class="text-[11px] font-mono text-zinc-500">01. PDF / PHOTO UPLOAD</div>
-                <div class="mt-1 text-sm text-zinc-200">Vendor_Invoice_DEC26.pdf (WhatsApp / Email)</div>
-              </div>
-              <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-indigo-300">02. EXTRACT &amp; VALIDATE GST</div>
-                <div class="mt-1 text-xs font-mono text-zinc-300">GSTIN: 27AABCU9603R1ZM ✓ | Total: ₹48,200</div>
-              </div>
-              <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-emerald-300">03. TALLY / SHEETS SYNC ✅</div>
-                <div class="mt-1 text-sm text-zinc-100">Voucher queued in Tally &amp; logged to Google Sheets.</div>
+              <div class="rounded-xl border border-[#FC1D95]/35 bg-[#FC1D95]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#FC1D95]">03. BOOKED &amp; LOGGED</div>
+                <div class="mt-1 text-sm text-zinc-100">Confirmed for 10:00 AM IST. Calendar invite sent.</div>
               </div>
             </div>
 
-            <!-- Panel 3: RAG -->
-            <div data-preview-panel="rag" class="hidden mt-4 space-y-3">
-              <div class="rounded-xl border border-white/[0.06] bg-[#09090B] p-3.5">
-                <div class="text-[11px] font-mono text-zinc-500">01. STAFF / CUSTOMER QUERY</div>
-                <div class="mt-1 text-sm text-zinc-200">"What is our return window for custom B2B orders?"</div>
+            <!-- Panel 2: Invoice OCR -->
+            <div data-preview-panel="invoice" class="mt-4 hidden space-y-3">
+              <div class="rounded-xl border border-white/[0.08] bg-black p-3.5">
+                <div class="text-[11px] font-mono text-zinc-500">01. WHATSAPP BILL PHOTO / PDF</div>
+                <div class="mt-1 text-sm text-zinc-200">INV-2048.pdf • ₹48,380 (18% GST)</div>
               </div>
-              <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-indigo-300">02. SOP VECTOR RETRIEVAL</div>
-                <div class="mt-1 text-xs font-mono text-zinc-300">Matched: SOP_Returns_v4.pdf (Section 3.2)</div>
+              <div class="h-0.5 w-full rounded-full pipeline-pulse"></div>
+              <div class="rounded-xl border border-[#00A3FE]/40 bg-[#00A3FE]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#00A3FE]">02. PYTHON GST MATH CHECK</div>
+                <div class="mt-1 text-xs font-mono text-zinc-200">GSTIN Valid • CGST+SGST Verified • No Duplicate</div>
               </div>
-              <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3.5">
-                <div class="text-[11px] font-mono text-emerald-300">03. GROUNDED REPLY + HANDOFF</div>
-                <div class="mt-1 text-sm text-zinc-100">Instant cited answer, or escalates to manager on request.</div>
+              <div class="rounded-xl border border-[#FC1D95]/35 bg-[#FC1D95]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#FC1D95]">03. SYNCED TO TALLY / SHEETS</div>
+                <div class="mt-1 text-sm text-zinc-100">Pushed cleanly in 2.4s. Zero manual typing.</div>
+              </div>
+            </div>
+
+            <!-- Panel 3: RAG Chat -->
+            <div data-preview-panel="rag" class="mt-4 hidden space-y-3">
+              <div class="rounded-xl border border-white/[0.08] bg-black p-3.5">
+                <div class="text-[11px] font-mono text-zinc-500">01. CUSTOMER / STAFF QUERY</div>
+                <div class="mt-1 text-sm text-zinc-200">"What packages and timings do you offer?"</div>
+              </div>
+              <div class="h-0.5 w-full rounded-full pipeline-pulse"></div>
+              <div class="rounded-xl border border-[#00A3FE]/40 bg-[#00A3FE]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#00A3FE]">02. KNOWLEDGE RETRIEVAL</div>
+                <div class="mt-1 text-xs font-mono text-zinc-200">Matched: Services_Pricing_SOP.pdf</div>
+              </div>
+              <div class="rounded-xl border border-[#FC1D95]/35 bg-[#FC1D95]/10 p-3.5">
+                <div class="text-[11px] font-mono text-[#FC1D95]">03. GROUNDED REPLY + HANDOFF</div>
+                <div class="mt-1 text-sm text-zinc-100">Instant accurate answer, or escalates to human on request.</div>
               </div>
             </div>
           </div>
@@ -234,54 +236,54 @@
     </section>
 
     <!-- Bento Grid: Services & Live Demo -->
-    <section id="services" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+    <section id="services" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.08]">
       <div class="max-w-2xl">
-        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Core Capabilities</span>
+        <span class="font-mono text-xs uppercase tracking-widest text-[#00A3FE]">Our Services</span>
         <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-4xl">
-          Built for real operations, not toy demos
+          AI Chatbots &amp; Appointment Booking Built for Real Growth
         </h2>
         <p class="mt-3 text-zinc-400">
-          Every system includes structured error handling, database logging, and clean human handoff.
+          Capture every inquiry across WhatsApp and your website, book appointments automatically, and eliminate repetitive back-office tasks.
         </p>
       </div>
 
       <div class="bento-grid mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
-        <!-- Card 1: Lead & Appointment Booking (2 cols on desktop) -->
-        <article id="live-demo" class="bento-card md:col-span-2 rounded-2xl border border-white/[0.08] bg-[#111114] p-6 flex flex-col justify-between">
+        <!-- Card 1: Appointment Booking via WhatsApp & Web (2 cols on desktop) -->
+        <article id="live-demo" class="bento-card md:col-span-2 rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs text-emerald-300 border border-emerald-500/20">
-                01 / WHATSAPP BOOKING AGENT
+              <span class="inline-flex items-center rounded-md bg-[#00A3FE]/15 px-2.5 py-1 font-mono text-xs text-[#00A3FE] border border-[#00A3FE]/30">
+                01 / WHATSAPP &amp; WEB BOOKING
               </span>
-              <span class="font-mono text-xs text-zinc-500">IST • 3s Debounce • Cal.com</span>
+              <span class="font-mono text-xs text-zinc-500">IST AM/PM • Cal.com • Google Calendar</span>
             </div>
             <h3 class="mt-4 text-xl font-bold text-white sm:text-2xl">
-              Lead &amp; Appointment Booking Automation
+              Appointment Booking via WhatsApp &amp; Web
             </h3>
             <p class="mt-2 text-sm leading-relaxed text-zinc-400">
-              Qualifies inbound WhatsApp leads 24/7, checks live calendar availability in IST AM/PM slots, books appointments directly, and pauses automatically when a human steps in.
+              Turns inbound WhatsApp and web visitors into confirmed calendar bookings 24/7. Checks live availability in IST AM/PM slots, prevents double-bookings, and hands off to your team when needed.
             </p>
 
-            <!-- Realistic WhatsApp Chat Preview -->
-            <div class="mt-5 rounded-xl border border-white/[0.08] bg-[#09090B] p-4 space-y-3">
+            <!-- Realistic Chat Preview -->
+            <div class="mt-5 rounded-xl border border-white/[0.08] bg-black p-4 space-y-3">
               <div class="flex justify-end">
-                <div class="max-w-[85%] rounded-2xl rounded-tr-sm bg-emerald-600/20 border border-emerald-500/30 px-3.5 py-2 text-xs sm:text-sm text-zinc-100">
+                <div class="max-w-[85%] rounded-2xl rounded-tr-sm bg-[#00A3FE]/15 border border-[#00A3FE]/35 px-3.5 py-2 text-xs sm:text-sm text-zinc-100">
                   Hi! Do you have any slots free tomorrow?
                 </div>
               </div>
               <div class="flex justify-start">
-                <div class="max-w-[88%] rounded-2xl rounded-tl-sm bg-[#18181B] border border-white/[0.08] px-3.5 py-2.5 text-xs sm:text-sm text-zinc-200">
-                  Yes! Tomorrow we have <span class="font-mono text-emerald-300">10:30 AM IST</span>, <span class="font-mono text-emerald-300">2:00 PM IST</span>, and <span class="font-mono text-emerald-300">4:30 PM IST</span>. Which works best?
+                <div class="max-w-[88%] rounded-2xl rounded-tl-sm bg-[#111218] border border-white/[0.08] px-3.5 py-2.5 text-xs sm:text-sm text-zinc-200">
+                  Yes! Tomorrow we have <span class="font-mono text-[#00A3FE]">10:30 AM IST</span>, <span class="font-mono text-[#00A3FE]">2:00 PM IST</span>, and <span class="font-mono text-[#00A3FE]">4:30 PM IST</span>. Which works best?
                 </div>
               </div>
               <div class="flex justify-end">
-                <div class="max-w-[85%] rounded-2xl rounded-tr-sm bg-emerald-600/20 border border-emerald-500/30 px-3.5 py-2 text-xs sm:text-sm text-zinc-100">
+                <div class="max-w-[85%] rounded-2xl rounded-tr-sm bg-[#00A3FE]/15 border border-[#00A3FE]/35 px-3.5 py-2 text-xs sm:text-sm text-zinc-100">
                   2:00 PM IST please. Name is Aarav.
                 </div>
               </div>
               <div class="flex justify-start">
-                <div class="max-w-[88%] rounded-2xl rounded-tl-sm bg-[#18181B] border border-emerald-500/30 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100">
-                  <span class="font-semibold text-emerald-400">Confirmed ✅</span> Aarav, your 30-min consultation is booked for tomorrow at <span class="font-mono">2:00 PM IST</span>.
+                <div class="max-w-[88%] rounded-2xl rounded-tl-sm bg-[#111218] border border-[#FC1D95]/40 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100">
+                  <span class="font-semibold text-[#FC1D95]">Confirmed ✅</span> Aarav, your appointment is booked for tomorrow at <span class="font-mono text-[#00A3FE]">2:00 PM IST</span>.
                 </div>
               </div>
             </div>
@@ -293,116 +295,214 @@
               data-config-href="liveDemoUrl"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-emerald-500/15 border border-emerald-500/30 px-4 py-2 text-sm font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
+              class="btn-primary gap-2 text-sm"
             >
-              Open Live /chat Demo
+              Launch Live Web Chat Demo
               <span aria-hidden="true">↗</span>
             </a>
-            <span class="font-mono text-xs text-zinc-500">Zero double-bookings</span>
+            <span class="font-mono text-xs text-zinc-500">Connected to live Cal.com backend</span>
           </div>
         </article>
 
-        <!-- Card 2: Document & Invoice Processing -->
-        <article class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6 flex flex-col justify-between">
+        <!-- Card 2: AI Chatbot via WhatsApp & Web -->
+        <article class="bento-card bento-card-rose rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
           <div>
-            <span class="inline-flex items-center rounded-md bg-indigo-500/10 px-2.5 py-1 font-mono text-xs text-indigo-300 border border-indigo-500/20">
-              02 / DOCUMENT OCR
+            <span class="inline-flex items-center rounded-md bg-[#FC1D95]/15 px-2.5 py-1 font-mono text-xs text-[#FC1D95] border border-[#FC1D95]/30">
+              02 / AI CHATBOT
             </span>
             <h3 class="mt-4 text-xl font-bold text-white">
-              Document &amp; Invoice Processing
+              AI Chatbot via WhatsApp &amp; Web
             </h3>
             <p class="mt-2 text-sm leading-relaxed text-zinc-400">
-              Turn messy supplier PDFs and WhatsApp photos into validated accounting entries in seconds.
+              Trained on your services, pricing, timings, and FAQs. Replies in under 3 seconds on both WhatsApp and your website, qualifies leads, and escalates complex queries to your staff.
             </p>
 
             <div class="mt-5 space-y-2.5">
-              <div class="rounded-lg border border-white/[0.06] bg-[#09090B] px-3 py-2.5 text-xs font-mono text-zinc-300">
-                1. PDF / Photo Ingestion
+              <div class="rounded-lg border border-white/[0.08] bg-black px-3 py-2.5 text-xs font-mono text-zinc-300">
+                • Instant 24/7 FAQ &amp; lead capture
               </div>
-              <div class="text-center text-xs text-zinc-600">↓</div>
-              <div class="rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-2.5 text-xs font-mono text-indigo-200">
-                2. Extract &amp; Validate GST
+              <div class="rounded-lg border border-[#00A3FE]/30 bg-[#00A3FE]/10 px-3 py-2.5 text-xs font-mono text-[#00A3FE]">
+                • WhatsApp + Website widget
               </div>
-              <div class="text-center text-xs text-zinc-600">↓</div>
-              <div class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2.5 text-xs font-mono text-emerald-200">
-                3. Tally / Google Sheets
+              <div class="rounded-lg border border-[#FC1D95]/30 bg-[#FC1D95]/10 px-3 py-2.5 text-xs font-mono text-[#FC1D95]">
+                • One-click human handoff
               </div>
             </div>
           </div>
 
           <div class="mt-5 pt-2 font-mono text-xs text-zinc-500">
-            Cuts manual data entry by 90%
+            Zero missed after-hours leads
           </div>
         </article>
 
-        <!-- Card 3: Custom RAG & AI Knowledge Assistants -->
-        <article class="bento-card md:col-span-2 rounded-2xl border border-white/[0.08] bg-[#111114] p-6">
+        <!-- Card 3: Document & Invoice Processing -->
+        <article class="bento-card md:col-span-2 rounded-2xl border border-white/[0.09] bg-[#09090D] p-6">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="inline-flex items-center rounded-md bg-indigo-500/10 px-2.5 py-1 font-mono text-xs text-indigo-300 border border-indigo-500/20">
-              03 / CUSTOM RAG ASSISTANTS
+            <span class="inline-flex items-center rounded-md bg-[#00A3FE]/15 px-2.5 py-1 font-mono text-xs text-[#00A3FE] border border-[#00A3FE]/30">
+              03 / DOCUMENT &amp; INVOICE AUTOMATION
             </span>
-            <span class="font-mono text-xs text-zinc-500">SOPs • Catalogs • Human Handoff</span>
+            <span class="font-mono text-xs text-zinc-500">PDFs • GST Math • Tally / Sheets</span>
           </div>
           <h3 class="mt-4 text-xl font-bold text-white">
-            Custom RAG &amp; AI Knowledge Assistants
+            Document &amp; Invoice Processing Pipelines
           </h3>
           <p class="mt-2 text-sm leading-relaxed text-zinc-400">
-            Trained privately on your SOPs, pricing sheets, and product catalogs. Answers staff or customer questions with grounded citations and escalates edge cases to a human owner immediately.
+            Staff or vendors drop bills, receipts, or KYC PDFs on WhatsApp. Our pipeline extracts line items and GSTIN, validates GST math in Python, flags duplicates, and syncs clean records to Google Sheets, Excel, or Tally.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-full border border-white/10 bg-[#09090B] px-3 py-1 text-xs text-zinc-300">Citation-backed answers</span>
-            <span class="rounded-full border border-white/10 bg-[#09090B] px-3 py-1 text-xs text-zinc-300">Instant human handoff</span>
-            <span class="rounded-full border border-white/10 bg-[#09090B] px-3 py-1 text-xs text-zinc-300">Role-based access</span>
+            <span class="rounded-full border border-[#00A3FE]/30 bg-black px-3 py-1 text-xs text-zinc-200">GST math verification</span>
+            <span class="rounded-full border border-[#FC1D95]/30 bg-black px-3 py-1 text-xs text-zinc-200">Duplicate bill detection</span>
+            <span class="rounded-full border border-white/15 bg-black px-3 py-1 text-xs text-zinc-200">Tally &amp; Sheets export</span>
           </div>
         </article>
 
         <!-- Card 4: Tech Stack & Proof Strip -->
-        <article class="bento-card md:col-span-1 rounded-2xl border border-white/[0.08] bg-[#111114] p-6 flex flex-col justify-between">
+        <article class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
           <div>
-            <span class="font-mono text-xs uppercase tracking-wider text-zinc-400">Production Stack</span>
-            <h3 class="mt-2 text-lg font-bold text-white">Battle-Tested Infrastructure</h3>
+            <span class="font-mono text-xs uppercase tracking-wider text-[#FC1D95]">Production Stack</span>
+            <h3 class="mt-2 text-lg font-bold text-white">Engineered in Code</h3>
             <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">FastAPI</span>
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">Groq</span>
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">Gemini</span>
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">Cal.com</span>
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">Supabase</span>
-              <span class="rounded-md border border-white/10 bg-[#09090B] px-2.5 py-1.5 font-mono text-xs text-zinc-200">Meta Cloud API</span>
+              <span class="rounded-md border border-[#00A3FE]/30 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">FastAPI</span>
+              <span class="rounded-md border border-white/15 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">Groq</span>
+              <span class="rounded-md border border-white/15 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">Gemini</span>
+              <span class="rounded-md border border-[#FC1D95]/30 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">Cal.com</span>
+              <span class="rounded-md border border-white/15 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">Supabase</span>
+              <span class="rounded-md border border-white/15 bg-black px-2.5 py-1.5 font-mono text-xs text-zinc-200">Meta Cloud API</span>
             </div>
           </div>
           <p class="mt-4 text-xs text-zinc-500">
-            Sub-second inference, Postgres audit trails, and zero vendor lock-in.
+            Built with Python, Postgres audit logs, and zero fragile no-code bloat.
           </p>
         </article>
       </div>
     </section>
 
-    <!-- 3-Step Process -->
-    <section id="process" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.06]">
+    <!-- 5 Client Reviews -->
+    <section id="reviews" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.08]">
       <div class="max-w-2xl">
-        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">How We Ship</span>
+        <span class="font-mono text-xs uppercase tracking-widest text-[#FC1D95]">Client Reviews</span>
+        <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-4xl">
+          Trusted by clinics, studios, and growing teams
+        </h2>
+        <p class="mt-3 text-zinc-400">
+          Real results from automating lead qualification, WhatsApp &amp; web booking, and back-office ops.
+        </p>
+      </div>
+
+      <div class="reviews-grid mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Review 1 -->
+        <article class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm tracking-wider text-[#FC1D95]" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="rounded-full border border-[#00A3FE]/30 bg-[#00A3FE]/10 px-2.5 py-0.5 font-mono text-[11px] text-[#00A3FE]">28 bookings / mo</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              “Patients used to message us after 8 PM and book elsewhere by morning. Now Inovex's WhatsApp bot replies in 3 seconds and puts confirmed slots straight onto our Google Calendar.”
+            </p>
+          </div>
+          <div class="mt-5 border-t border-white/[0.08] pt-4">
+            <div class="text-sm font-bold text-white">Dr. Kavya Nair</div>
+            <div class="text-xs text-zinc-500">SmileCraft Dental Clinic</div>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bento-card bento-card-rose rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm tracking-wider text-[#FC1D95]" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="rounded-full border border-[#FC1D95]/30 bg-[#FC1D95]/10 px-2.5 py-0.5 font-mono text-[11px] text-[#FC1D95]">Zero missed DMs</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              “Our stylists are busy with clients all weekend and couldn’t answer WhatsApp. The chatbot handles keratin pricing questions and books Saturday slots automatically.”
+            </p>
+          </div>
+          <div class="mt-5 border-t border-white/[0.08] pt-4">
+            <div class="text-sm font-bold text-white">Rohan Mehta</div>
+            <div class="text-xs text-zinc-500">Aura Unisex Salon &amp; Studio</div>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm tracking-wider text-[#FC1D95]" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="rounded-full border border-[#00A3FE]/30 bg-[#00A3FE]/10 px-2.5 py-0.5 font-mono text-[11px] text-[#00A3FE]">3x faster leads</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              “We connected the web chatbot to our Instagram ads. It qualifies the client’s BHK size and budget first, then books site visits only for serious buyers.”
+            </p>
+          </div>
+          <div class="mt-5 border-t border-white/[0.08] pt-4">
+            <div class="text-sm font-bold text-white">Ananya Deshmukh</div>
+            <div class="text-xs text-zinc-500">SpaceLine Interiors</div>
+          </div>
+        </article>
+
+        <!-- Review 4 -->
+        <article class="bento-card bento-card-rose rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm tracking-wider text-[#FC1D95]" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="rounded-full border border-[#FC1D95]/30 bg-[#FC1D95]/10 px-2.5 py-0.5 font-mono text-[11px] text-[#FC1D95]">85% time saved</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              “The invoice pipeline checks GST math and catches duplicate vendor bills before exporting to Sheets. Saved our junior staff hours of manual entry every week.”
+            </p>
+          </div>
+          <div class="mt-5 border-t border-white/[0.08] pt-4">
+            <div class="text-sm font-bold text-white">Vikram Kulkarni</div>
+            <div class="text-xs text-zinc-500">Kulkarni &amp; Associates (CA)</div>
+          </div>
+        </article>
+
+        <!-- Review 5 -->
+        <article class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm tracking-wider text-[#FC1D95]" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="rounded-full border border-[#00A3FE]/30 bg-[#00A3FE]/10 px-2.5 py-0.5 font-mono text-[11px] text-[#00A3FE]">24/7 Web + WhatsApp</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              “Parents ask the same batch timing and fee questions 50 times a day. Inovex’s chatbot answers accurately on both our website and WhatsApp, and books counseling calls directly with our admission team.”
+            </p>
+          </div>
+          <div class="mt-5 border-t border-white/[0.08] pt-4">
+            <div class="text-sm font-bold text-white">Siddharth Rao</div>
+            <div class="text-xs text-zinc-500">ApexPrep Coaching Academy</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3-Step Process -->
+    <section id="process" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.08]">
+      <div class="max-w-2xl">
+        <span class="font-mono text-xs uppercase tracking-widest text-[#00A3FE]">How We Ship</span>
         <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-4xl">
           From audit to live automation in one week
         </h2>
       </div>
 
       <div class="process-grid mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
-        <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6">
-          <div class="font-mono text-sm font-semibold text-emerald-400">01. 15-Min Workflow Audit</div>
+        <div class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6">
+          <div class="font-mono text-sm font-semibold text-[#00A3FE]">01. 15-Min Workflow Audit</div>
           <h3 class="mt-3 text-lg font-bold text-white">Map the Bottleneck</h3>
           <p class="mt-2 text-sm text-zinc-400">
-            We review your lead flow, calendar/ERP tools, and manual bottlenecks on a quick call and lock in clear ROI targets.
+            We review your lead flow, calendar tools, and manual bottlenecks on a quick call and lock in clear ROI targets.
           </p>
         </div>
-        <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6">
-          <div class="font-mono text-sm font-semibold text-indigo-400">02. Build in 5-7 Days</div>
+        <div class="bento-card bento-card-rose rounded-2xl border border-white/[0.09] bg-[#09090D] p-6">
+          <div class="font-mono text-sm font-semibold text-[#FC1D95]">02. Build in 5–7 Days</div>
           <h3 class="mt-3 text-lg font-bold text-white">Engineer &amp; Test</h3>
           <p class="mt-2 text-sm text-zinc-400">
-            We build your AI agent, connect WhatsApp, Cal.com, or Tally/Sheets, and stress-test edge cases in a live sandbox.
+            We build your AI chatbot, connect WhatsApp, Web Chat, Cal.com, or Sheets, and test every edge case live.
           </p>
         </div>
-        <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6">
-          <div class="font-mono text-sm font-semibold text-emerald-400">03. Launch &amp; Support</div>
+        <div class="bento-card rounded-2xl border border-white/[0.09] bg-[#09090D] p-6">
+          <div class="font-mono text-sm font-semibold text-[#00A3FE]">03. Launch &amp; Support</div>
           <h3 class="mt-3 text-lg font-bold text-white">Go Live Smoothly</h3>
           <p class="mt-2 text-sm text-zinc-400">
             We deploy to production, train your team on human handoffs, and monitor logs so every lead is captured.
@@ -411,140 +511,53 @@
       </div>
     </section>
 
-    <!-- Pricing Tiers -->
-    <section id="pricing" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.06]">
-      <div class="max-w-2xl">
-        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Transparent Pricing</span>
-        <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-4xl">
-          Fixed-scope builds with zero guesswork
-        </h2>
-      </div>
-
-      <div class="pricing-grid mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
-        <!-- Starter -->
-        <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6 flex flex-col justify-between">
-          <div>
-            <h3 class="text-lg font-bold text-white">Starter Automation</h3>
-            <p class="mt-1 text-sm text-zinc-400">Best for single-workflow lead booking or invoice capture.</p>
-            <div class="mt-5 text-3xl font-extrabold text-white">₹35,000 <span class="text-xs font-normal text-zinc-500">/ build</span></div>
-            <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
-              <li>• 1 WhatsApp AI Booking or OCR workflow</li>
-              <li>• Cal.com or Google Sheets integration</li>
-              <li>• Human handoff + owner alerts</li>
-              <li>• 14-day post-launch support</li>
-            </ul>
-          </div>
-          <a
-            href="https://cal.com/ra-bruhh-aios7z/30min"
-            data-config-href="calLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg border border-white/15 bg-[#09090B] px-4 py-2.5 text-sm font-semibold text-white transition hover:border-white/30"
-          >
-            Book Free Audit
-          </a>
-        </div>
-
-        <!-- Growth -->
-        <div class="bento-card rounded-2xl border border-emerald-500/40 bg-[#111114] p-6 flex flex-col justify-between shadow-lg shadow-emerald-500/10">
-          <div>
-            <div class="flex items-center justify-between">
-              <h3 class="text-lg font-bold text-white">Growth Ops Suite</h3>
-              <span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 font-mono text-[11px] text-emerald-300 border border-emerald-500/30">POPULAR</span>
-            </div>
-            <p class="mt-1 text-sm text-zinc-400">Full lead-to-booking + document/CRM automation.</p>
-            <div class="mt-5 text-3xl font-extrabold text-white">₹65,000 <span class="text-xs font-normal text-zinc-500">/ build</span></div>
-            <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
-              <li>• Up to 3 integrated AI workflows</li>
-              <li>• Custom RAG on SOPs &amp; catalogs</li>
-              <li>• Supabase dashboard &amp; CRM/Tally sync</li>
-              <li>• 30-day priority support &amp; tuning</li>
-            </ul>
-          </div>
-          <a
-            href="https://cal.com/ra-bruhh-aios7z/30min"
-            data-config-href="calLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-emerald-400"
-          >
-            Book Free Audit
-          </a>
-        </div>
-
-        <!-- Custom -->
-        <div class="bento-card rounded-2xl border border-white/[0.08] bg-[#111114] p-6 flex flex-col justify-between">
-          <div>
-            <h3 class="text-lg font-bold text-white">Custom</h3>
-            <p class="mt-1 text-sm text-zinc-400">Multi-branch systems, custom ERPs, and dedicated SLAs.</p>
-            <div class="mt-5 text-3xl font-extrabold text-white">Let's Talk</div>
-            <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
-              <li>• Bespoke multi-agent architecture</li>
-              <li>• Private VPC / on-prem deployment</li>
-              <li>• Custom API &amp; ERP integrations</li>
-              <li>• Ongoing retainer &amp; SLA options</li>
-            </ul>
-          </div>
-          <a
-            href="https://cal.com/ra-bruhh-aios7z/30min"
-            data-config-href="calLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-6 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg border border-white/15 bg-[#09090B] px-4 py-2.5 text-sm font-semibold text-white transition hover:border-white/30"
-          >
-            Schedule Discovery
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- FAQ Accordion -->
-    <section id="faq" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.06]">
+    <section id="faq" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20 border-t border-white/[0.08]">
       <div class="text-center">
-        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">FAQ</span>
+        <span class="font-mono text-xs uppercase tracking-widest text-[#FC1D95]">FAQ</span>
         <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
           Common Questions
         </h2>
       </div>
 
       <div class="mt-8 space-y-3">
-        <div class="rounded-xl border border-white/[0.08] bg-[#111114]">
+        <div class="rounded-xl border border-white/[0.09] bg-[#09090D]">
           <button type="button" class="faq-toggle flex min-h-[44px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
-            <span>How fast can you launch our WhatsApp AI booking agent?</span>
-            <span class="faq-icon font-mono text-zinc-400 transition-transform">+</span>
+            <span>How fast can you launch our WhatsApp &amp; Web AI booking chatbot?</span>
+            <span class="faq-icon font-mono text-[#00A3FE] transition-transform">+</span>
           </button>
           <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-zinc-400">
-            Most Starter and Growth builds go live in 5–7 days, including calendar integration, prompt tuning, and end-to-end testing.
+            Most builds go live in 5–7 days, including calendar integration, FAQ training, and end-to-end testing.
           </div>
         </div>
 
-        <div class="rounded-xl border border-white/[0.08] bg-[#111114]">
+        <div class="rounded-xl border border-white/[0.09] bg-[#09090D]">
           <button type="button" class="faq-toggle flex min-h-[44px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
             <span>What happens if the AI doesn't know an answer or a lead wants a human?</span>
-            <span class="faq-icon font-mono text-zinc-400 transition-transform">+</span>
+            <span class="faq-icon font-mono text-[#00A3FE] transition-transform">+</span>
           </button>
           <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-zinc-400">
-            Human handoff is built in. The bot immediately pauses itself for that lead and alerts your team via WhatsApp so a human can take over seamlessly.
+            Human handoff is built in. The bot immediately pauses itself for that lead and alerts your team so a human can take over seamlessly.
           </div>
         </div>
 
-        <div class="rounded-xl border border-white/[0.08] bg-[#111114]">
+        <div class="rounded-xl border border-white/[0.09] bg-[#09090D]">
           <button type="button" class="faq-toggle flex min-h-[44px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
             <span>Do we own the code and data?</span>
-            <span class="faq-icon font-mono text-zinc-400 transition-transform">+</span>
+            <span class="faq-icon font-mono text-[#00A3FE] transition-transform">+</span>
           </button>
           <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-zinc-400">
             Yes. Everything runs on your own accounts (Supabase, Cal.com, Meta Cloud API / Twilio, and LLM keys) with full repository ownership.
           </div>
         </div>
 
-        <div class="rounded-xl border border-white/[0.08] bg-[#111114]">
+        <div class="rounded-xl border border-white/[0.09] bg-[#09090D]">
           <button type="button" class="faq-toggle flex min-h-[44px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
-            <span>Can you integrate with Tally, Google Sheets, or our existing CRM?</span>
-            <span class="faq-icon font-mono text-zinc-400 transition-transform">+</span>
+            <span>Can we test the booking bot before starting?</span>
+            <span class="faq-icon font-mono text-[#00A3FE] transition-transform">+</span>
           </button>
           <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-zinc-400">
-            Yes — we connect directly via REST APIs, webhooks, or structured exports so your team never has to copy-paste data manually.
+            Yes! Click "Try Live Demo" anywhere on this page to chat with our live AI booking agent and watch it check real calendar slots in real time.
           </div>
         </div>
       </div>
@@ -552,27 +565,27 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-white/[0.08] bg-[#09090B]">
+  <footer class="border-t border-white/[0.09] bg-black">
     <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <div class="grid gap-8 md:grid-cols-2 md:items-center">
         <div>
-          <div class="text-lg font-bold text-white" data-config="agencyName">NexaFlow AI</div>
-          <p class="mt-1 text-sm text-zinc-400" data-config="tagline">Custom AI Systems That Book Leads &amp; Eliminate Manual Work</p>
+          <div class="text-lg font-bold text-white" data-config="agencyName">Inovex</div>
+          <p class="mt-1 text-sm text-zinc-400" data-config="tagline">AI Chatbots &amp; Appointment Booking via WhatsApp &amp; Web</p>
           <p class="mt-2 font-mono text-xs text-zinc-500">Based in <span data-config="location">India</span></p>
         </div>
 
         <div class="flex flex-wrap gap-3 md:justify-end">
           <a
-            href="mailto:hello@nexaflowai.in"
+            href="mailto:hello@inovex.ai"
             data-config-href="mailto"
-            class="inline-flex min-h-[44px] items-center rounded-lg border border-white/10 bg-[#111114] px-3.5 py-2 text-xs font-mono text-zinc-300 hover:border-white/25 hover:text-white"
+            class="inline-flex min-h-[44px] items-center rounded-lg border border-white/15 bg-[#09090D] px-3.5 py-2 text-xs font-mono text-zinc-300 hover:border-[#00A3FE] hover:text-white"
           >
-            <span data-config="email">hello@nexaflowai.in</span>
+            <span data-config="email">hello@inovex.ai</span>
           </a>
           <a
             href="tel:+919000000000"
             data-config-href="tel"
-            class="inline-flex min-h-[44px] items-center rounded-lg border border-white/10 bg-[#111114] px-3.5 py-2 text-xs font-mono text-zinc-300 hover:border-white/25 hover:text-white"
+            class="inline-flex min-h-[44px] items-center rounded-lg border border-white/15 bg-[#09090D] px-3.5 py-2 text-xs font-mono text-zinc-300 hover:border-[#00A3FE] hover:text-white"
           >
             <span data-config="phone">+91 90000 00000</span>
           </a>
@@ -581,7 +594,7 @@
             data-config-href="whatsapp"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex min-h-[44px] items-center rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-mono text-emerald-300 hover:bg-emerald-500/20"
+            class="inline-flex min-h-[44px] items-center rounded-lg border border-[#00A3FE]/40 bg-[#00A3FE]/10 px-3.5 py-2 text-xs font-mono text-[#00A3FE] hover:bg-[#00A3FE]/20"
           >
             WhatsApp
           </a>
@@ -590,7 +603,7 @@
             data-config-href="calLink"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex min-h-[44px] items-center rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-2 text-xs font-mono text-indigo-300 hover:bg-indigo-500/20"
+            class="inline-flex min-h-[44px] items-center rounded-lg border border-[#FC1D95]/40 bg-[#FC1D95]/10 px-3.5 py-2 text-xs font-mono text-[#FC1D95] hover:bg-[#FC1D95]/20"
           >
             Cal.com
           </a>
